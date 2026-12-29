@@ -1,6 +1,7 @@
 # Togar Personal Portfolio
 
 ## Description
+My personal website - Thomas Togar Smith
 Welcome to this Project! This is a Personal Portfolio Website made with HTML, CSS, JS. It is more about me and displays information about skills that I have in Programmingly and few other Computer related skill. I hope you enjoy and I look forward to your contributions!
 
 ## Contributing
